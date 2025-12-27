@@ -23,17 +23,12 @@ The server manages the core data flow and business rules, including:
 
 ## Installation
 
-1.  Navigate to the server directory:
-    ```bash
-    cd server
-    ```
-
-2.  Install dependencies:
+1.  Install dependencies:
     ```bash
     npm install
     ```
 
-3.  **Environment Variables**:
+2.  **Environment Variables**:
     Create a `.env` file in the `server` root with the following keys:
     ```env
     PORT=4000
